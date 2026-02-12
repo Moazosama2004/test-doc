@@ -1,5 +1,6 @@
 ---
 title: Welcome to Foodie
+excerpt: '4'
 hidden: false
 ---
 <Callout icon="📘" theme="info">
